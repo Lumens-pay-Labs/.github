@@ -1,42 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <radialGradient id="bg" cx="35%" cy="30%" r="85%">
-      <stop offset="0" stop-color="#2A1F6B"/>
-      <stop offset="0.55" stop-color="#140F38"/>
-      <stop offset="1" stop-color="#07061A"/>
-    </radialGradient>
-    <linearGradient id="star" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.35" stop-color="#C4B5FD"/>
-      <stop offset="0.7" stop-color="#7B61FF"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.15"/>
-      <stop offset="0.5" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8B7BFF" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8B7BFF" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F0C2E"/><stop offset="1" stop-color="#05040F"/></linearGradient>
+    <linearGradient id="s1" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="330" y2="0"><stop offset="0" stop-color="#7C3AED" stop-opacity="0"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <linearGradient id="s2" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="330" y2="0"><stop offset="0" stop-color="#06B6D4" stop-opacity="0"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="s3" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="330" y2="0"><stop offset="0" stop-color="#F472B6" stop-opacity="0"/><stop offset="1" stop-color="#F9A8D4"/></linearGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#E9E3FF"/><stop offset="1" stop-color="#A78BFA"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.6"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <g fill="#FFFFFF">
-    <circle cx="98" cy="112" r="2.5" opacity="0.7"/>
-    <circle cx="410" cy="92" r="2" opacity="0.55"/>
-    <circle cx="430" cy="400" r="2.5" opacity="0.6"/>
-    <circle cx="120" cy="410" r="1.8" opacity="0.5"/>
-    <circle cx="380" cy="168" r="1.6" opacity="0.5"/>
-  </g>
-  <circle cx="256" cy="256" r="170" fill="url(#glow)"/>
-  <g transform="rotate(-22 256 256)">
-    <path d="M70 256 A186 66 0 0 1 442 256" fill="none" stroke="url(#ring)" stroke-width="13" stroke-linecap="round" opacity="0.85"/>
-  </g>
-  <path d="M256 92 C270 206 306 242 420 256 C306 270 270 306 256 420 C242 306 206 270 92 256 C206 242 242 206 256 92 Z" fill="url(#star)"/>
-  <g transform="rotate(-22 256 256)">
-    <path d="M442 256 A186 66 0 0 1 70 256" fill="none" stroke="url(#ring)" stroke-width="13" stroke-linecap="round"/>
-    <circle cx="349" cy="313" r="17" fill="#22D3EE"/>
-    <circle cx="349" cy="313" r="7" fill="#FFFFFF"/>
-  </g>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <path d="M60 150 C190 150 250 200 330 256" fill="none" stroke="url(#s1)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M50 256 L330 256" fill="none" stroke="url(#s2)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M60 362 C190 362 250 312 330 256" fill="none" stroke="url(#s3)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="352" cy="256" r="120" fill="url(#glow)"/>
+  <path d="M352 166 C360 232 376 248 442 256 C376 264 360 280 352 346 C344 280 328 264 262 256 C328 248 344 232 352 166 Z" fill="url(#core)"/>
 </svg>

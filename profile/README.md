@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Lumens-pay-Labs/.github/main/profile/assets/banner.png" alt="Lumens-pay Labs: open payment rails on Stellar" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=7B61FF&center=true&vCenter=true&width=650&lines=Lumens-pay+Labs+%E2%9C%A6;Open+payments+on+Stellar;Stream+it.+Send+it.+Lend+it." alt="Lumens-pay Labs" />
 
 <br/>
 
